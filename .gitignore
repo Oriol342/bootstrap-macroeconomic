@@ -1,0 +1,15 @@
+# R
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+
+# knitr / rmarkdown intermediates
+*_cache/
+*.utf8.md
+*.knit.md
+analysis/report.html
+
+# OS / editor
+.DS_Store
+.vscode/
